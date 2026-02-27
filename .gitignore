@@ -1,0 +1,5 @@
+firebase_credentials.json
+**/firebase_credentials.json
+uploads/
+uploads_reg/
+.env

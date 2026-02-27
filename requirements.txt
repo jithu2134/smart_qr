@@ -1,0 +1,12 @@
+streamlit==1.39.0
+google-generativeai==0.8.3
+google-api-core==2.19.2
+protobuf>=4.25.0
+requests>=2.31.0
+opencv-python>=4.8.0
+firebase-admin>=6.0.0
+numpy>=1.24.0
+flask
+python-dotenv
+qrcode[pil]
+Pillow>=9.0.0
